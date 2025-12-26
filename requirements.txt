@@ -1,0 +1,9 @@
+opencv-python
+scikit-image
+sentence-transformers
+faiss-cpu
+PyPDF2
+pycryptodome
+transformers
+torch
+numpy
